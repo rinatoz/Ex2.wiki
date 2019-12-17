@@ -3,8 +3,8 @@
 * The implementation should be based on an efficient compact representation (should NOT be based on a n*n matrix).
 
 ## # **objects:**
-1.  HashMap<Integer,node_data> **v**;  --------->shows all the nodes in the directional weighted graph. 
-2.  ArrayList<edgeData> **e**; ----------------->shows all the edges in the directional weighted graph. 
+1.  HashMap<Integer,node_data> **v**-shows all the nodes in the directional weighted graph. 
+2.  ArrayList<edgeData> **e**-shows all the edges in the directional weighted graph. 
 
 ## mathods:
 public DGraph() - dipultive Constructor.
