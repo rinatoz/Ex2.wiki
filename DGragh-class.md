@@ -7,6 +7,8 @@
 2.  ArrayList<edgeData> **e**; ----------------->shows all the edges in the directional weighted graph. 
 
 ## mathods:
+public DGraph() - dipultive Constructor.
+
 public node_data getNode(int key) -return the node_data by the key.
 
 public edge_data getEdge(int src, int dest)- return the data of the edge (src,dest), null if none.
