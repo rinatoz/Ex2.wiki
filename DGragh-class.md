@@ -6,7 +6,7 @@
 1.  HashMap<Integer,node_data> **v**-shows all the nodes in the directional weighted graph. 
 2.  ArrayList<edgeData> **e**-shows all the edges in the directional weighted graph. 
 
-## methods:
+## **methods:**
 public DGraph() - dipultive Constructor.
 
 public node_data getNode(int key) -return the node_data by the key.
