@@ -1,5 +1,5 @@
-Authors: Rinat Oz , Daniel Gimpelman
-This project is about Directed Weighted Graphs.
+### Authors: Rinat Oz , Daniel Gimpelman
+### This project is about Directed Weighted Graphs.
 ### In this assignment we implemented:
 * a data structure of a node in the graph
 * a data structure of an edge in the graph. 
