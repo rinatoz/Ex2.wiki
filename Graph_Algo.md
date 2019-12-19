@@ -1,3 +1,5 @@
+This class represents the "regular" Graph Theory algorithms.
+
 ## objects:
 * graph p
 
