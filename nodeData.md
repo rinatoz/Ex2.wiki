@@ -11,6 +11,6 @@ nodeData() - dipultive constructor
 nodeData(int key) - this constructor is used at the read file (Graph_Algo Class) , to create same node with same key!
 nodeData(Point3D location, double weight)
 * getters and setters:
-To adjust the basic parameters (note that key cannot be change !).
+To adjust the basic parameters. key object havent set function! it mustn't change.
 
 
