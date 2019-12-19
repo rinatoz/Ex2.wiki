@@ -6,11 +6,11 @@
 * Point3D location - to present the node on the graph.
 
 ## functions:
-there are 3 constructors:
+### there are 3 constructors:
 * nodeData() - dipultive constructor
 * nodeData(int key) - this constructor is used at the read file (Graph_Algo Class) , to create same node with same key!
 * nodeData(Point3D location, double weight)
-getters and setters:
+### getters and setters:
 To adjust the basic parameters. key object havent set function! it mustn't change.
 
 
