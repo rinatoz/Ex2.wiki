@@ -1,4 +1,4 @@
-## node's objects:
+## objects:
 int key - the number of the node (not necessarily sequential, final).
 int tag - assistant tag for functions.
 double weight - to save the weight of the node.
