@@ -1,10 +1,9 @@
 ## objects:
-int key - the number of the node (not necessarily sequential, final).
-int tag - assistant tag for functions.
-double weight - to save the weight of the node.
-String info - save extra info (might be empty).
-Point3D location - to present the node on the graph.
-The methods of the node are:
+* int key - the number of the node (not necessarily sequential, final).
+* int tag - assistant tag for functions.
+* double weight - to save the weight of the node.
+* String info - save extra info (might be empty).
+* Point3D location - to present the node on the graph.
 
 ## functions:
 * there are 3 constructors:
