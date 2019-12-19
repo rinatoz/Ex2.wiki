@@ -1,3 +1,6 @@
+This class represents the set of operations applicable on a
+node (vertex) in a (directional) weighted graph.
+
 ## objects:
 * int key - the number of the node (not necessarily sequential, final).
 * int tag - assistant tag for functions.
