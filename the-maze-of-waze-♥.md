@@ -6,3 +6,5 @@
 * DGraph- This is the main data structure,it is contains the nodes and the edges.
 * Graph_Algo- This class has methods for the "regular" Graph Theory algorithms.
 * Graph_GUI- This class make a gui window to represent a graph.
+
+for more details about the classes,you shold read the pages on the right.
